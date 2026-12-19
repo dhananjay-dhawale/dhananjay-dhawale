@@ -1,104 +1,75 @@
-<h1 align="center">Hey 👋, I'm Dhananjay</h1>
-<h3 align="center">Software Engineer | Java Spring Boot Developer | 5⭐ on Codechef | Tech Enthusiast</h3>
+[![Dhananjay Dhawale — a brass knight lands on a chess activity calendar and reveals a board of projects](tour/0.gif)](https://dhananjay-dhawale.github.io/astro-portfolio/board/)
 
-<p align="center">
-  <a href="mailto:dhananjaydhawle2000@gmail.com">📧 Email</a> •
-  <a href="https://linkedin.com/in/dhananjay-dhawale-829659198/">💼 LinkedIn</a> •
-  <a href="https://dhananjay-dhawale.github.io/astro-portfolio/">🌐 Portfolio</a> •
-  <a href="https://leetcode.com/u/piudpie/">🧠 LeetCode</a> •
-  <a href="https://codeforces.com/profile/djay24">⚔️ Codeforces</a> •
-  <a href="https://www.codechef.com/users/piudpie">🔥 Codechef</a> •
-  <a href="https://monkeytype.com/profile/djayMonkey">⌨️ Monkeytype</a> •
-  <a href="https://www.geeksforgeeks.org/user/chessnoobdj/">🟢 GFG</a>
-</p>
+I build backend systems at BNY in Pune. I also write software to solve the little things that annoy me. Sometimes that means building an entire Chrome extension so I can leave my phone on the desk.
 
----
+**[Explore the 3D board ↗](https://dhananjay-dhawale.github.io/astro-portfolio/board/)**  ·  [Watch the 59-second film](https://dhananjay-dhawale.github.io/astro-portfolio/tour/knights-tour.mp4)  ·  [Portfolio](https://dhananjay-dhawale.github.io/astro-portfolio/)  ·  [LinkedIn](https://linkedin.com/in/dhananjay-dhawale-829659198/)
 
-### 💼 Current Role
+## Three things I wanted to fix
 
-- 💻 Software Development Engineer @ **BNY**, Pune
-- 👨‍💻 Building scalable REST APIs using **Java Spring Boot**
-- 🔁 Leading framework & Java 21 migration projects
-- ⚡ Angular + Spring Boot Full-Stack Contributor
-- 🧪 Improving accessibility & performance in enterprise applications
+<table>
+<tr>
+<td width="42%"><a href="https://dhananjay-dhawale.github.io/astro-portfolio/board/#chess"><img src="tour/1.gif" width="100%" alt="A brass knight beside two chess clocks and a calendar of sample games"></a></td>
+<td>
 
----
+### [Chess Analytics](https://github.com/dhananjay-dhawale/chess-analytics)
 
-### 🧠 Education
+I wanted a GitHub contribution graph for chess. My games were split between Chess.com and Lichess, so I built one calendar for both.
 
-- 🎓 **B.Tech in Computer Science Engineering**,
-  VNIT Nagpur
-  `2019 – 2023`
+<sub>Java · Spring Boot · React</sub>
 
----
+</td>
+</tr>
+<tr>
+<td><a href="https://dhananjay-dhawale.github.io/astro-portfolio/board/#wear"><img src="tour/2.gif" width="100%" alt="Tailored jackets slide apart on a brass rail"></a></td>
+<td>
 
-### 🚀 Tech Stack
+### [Wearfolio](https://dhananjay-dhawale.github.io/astro-portfolio/board/#wear)
 
-#### 💡 Languages
-![java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![typescript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![cpp](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![sql](https://img.shields.io/badge/sql-%23007396.svg?style=for-the-badge&logo=mysql&logoColor=white)
+I got tired of digging through my closet to decide what to wear. Now I can see everything I own on my phone. The app removes photo backgrounds right on the device.
 
-#### ⚙️ Frameworks & Tools
-![spring boot](https://img.shields.io/badge/springboot-%236DB33F.svg?style=for-the-badge&logo=springboot&logoColor=white)
-![angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![junit](https://img.shields.io/badge/junit-%2325A162.svg?style=for-the-badge&logo=junit5&logoColor=white)
-![docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+<sub>Expo · SQLite · Cloudflare Workers</sub>
 
-#### 🛢 Databases & DevOps
-![mysql](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![mongodb](https://img.shields.io/badge/mongodb-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![splunk](https://img.shields.io/badge/splunk-%23000000.svg?style=for-the-badge&logo=splunk&logoColor=white)
+</td>
+</tr>
+<tr>
+<td><a href="https://dhananjay-dhawale.github.io/astro-portfolio/board/#voice"><img src="tour/3.gif" width="100%" alt="A ribbon microphone and a reel-to-reel recorder with a moving waveform"></a></td>
+<td>
 
----
+### [Twitter Voice Notes](https://github.com/dhananjay-dhawale/twitter-voice-note-extension)
 
-### 🧩 Featured Projects
+I wanted to send voice notes in Twitter DMs from my laptop. My extension records the message and turns the waveform into a shareable video.
 
-- 🌐 [**Portfolio Website**](https://dhananjay-dhawale.github.io/Portfolio/)
-  A minimal and responsive portfolio to showcase projects and skills.
+<sub>Web Audio · Canvas · H.264</sub>
 
-- 📊 [**Chess Heat Map**](https://chess-analytics-frontend.onrender.com/)
-  Full-stack Spring Boot + Angular app visualizing Lichess data in a calendar heatmap.
+</td>
+</tr>
+</table>
 
----
+## 64 squares, 50 kilometres
 
-### 🏆 Achievements
+<table>
+<tr>
+<td width="50%"><a href="https://dhananjay-dhawale.github.io/astro-portfolio/board/#tour"><img width="100%" src="tour/4.gif" alt="A mechanical knight tracing 63 legal jumps across 64 squares"></a></td>
+<td width="50%"><a href="https://dhananjay-dhawale.github.io/astro-portfolio/board/#ride"><img width="100%" src="tour/5.gif" alt="A brass-trimmed road bike with turning cranks"></a></td>
+</tr>
+<tr>
+<td valign="top">
 
-- 🏅 Achieved **5⭐ (2098)** on Codechef, **Expert (1617)** on Codeforces, and **Guardian (2293)** on LeetCode.
-- 🥇 Solved **4000+ DSA problems**, participated in **325+ contests**, and maintained a **404-day LeetCode streak**.
-- 🏆 Achieved Institute **Rank 1** on GFG and **Rank 18** on Hackerrank.
-- 🎖️ Secured multiple **Top 100 world ranks** in LeetCode/Codechef contests.
-- 🧑‍🏫 Mentored students in DSA across multiple colleges, with personal recommendations from professors.
+**[Step through the knight’s tour](https://dhananjay-dhawale.github.io/astro-portfolio/board/#tour)**
 
----
+Can a knight visit every square exactly once? Follow the green marker to see how Warnsdorff’s rule picks each jump. I've solved 4,000+ problems and competed in 325+ contests.
 
-### 🎯 Extracurricular Activities
+[LeetCode Guardian](https://leetcode.com/u/piudpie/) · [CodeChef 5★](https://www.codechef.com/users/piudpie) · [Codeforces Expert](https://codeforces.com/profile/djay24)
 
-- 🚴 President, Cyclists of VNIT
-- 🎹 Member, Chess & Photography Club
-- 📝 Writing blogs on Medium & threads on X
-- 🎶 Loves classical music, anime, AI/ML, piano, reading, and badminton.
+</td>
+<td valign="top">
 
----
+**[Ride with Cyclists of VNIT](https://dhananjay-dhawale.github.io/astro-portfolio/board/#ride)**
 
-### 📈 GitHub Stats
+I was president of our cycling club at VNIT Nagpur. One of my favourite memories is riding to Dragon Palace and back with the team. We covered 50 km and still had energy for games.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhananjay-dhawale&show_icons=true&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhananjay-dhawale&layout=compact&theme=radical" />
-</p>
+</td>
+</tr>
+</table>
 
----
-
-### 🔥 Streak & Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=dhananjay-dhawale&theme=radical&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dhananjay-dhawale&theme=react-dark" />
-</p>
+[Your move ↗](https://dhananjay-dhawale.github.io/astro-portfolio/board/)　 ·　 See if you can find the piano.
